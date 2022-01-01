@@ -12,7 +12,7 @@ Molotov | creates an explosion at this entity | 0
 Random | applies another random effect you don't have | 0
 
 ### Cocktails / Potions
-Name | Description | Item needed to brew | Statuseffects (Name, Duration in Ticks, Level)
+Name | Description | Item needed to brew | Statuseffects (Name, Duration in Ticks, Amplifier)
 ---|---|---|---
 Luck | Come on, get lucky! | Rabbit's Foot | Luck
 Radioactive | Chooses a random effect. Get them all! | Emerald | Random

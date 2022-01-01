@@ -11,7 +11,6 @@ Here's an overview of all the content and features added.
 * [[Sandstorm]]
 * [[Tornado]]
 * [[Monkey King]]
-* [[Killer Rabbit (Of Caerbannog)|https://minecraft.fandom.com/wiki/Rabbit#The_Killer_Bunny]]
 
 ### Blocks and Items
 * [[Lightning Trap]]
@@ -23,6 +22,12 @@ Here's an overview of all the content and features added.
 ### Structures / Features
 * [[Ruined House]]
 * [[Monkey King Level]]
+* [[Aether Portals]]
+
+### Gamerules
+* [[Player Heads]]
+* [[Evoker Bunnies]]
+* [[Flying Pigs]]
 
 ## Quality of Life
 * Villager follow emeralds and beds
@@ -34,6 +39,7 @@ Here's an overview of all the content and features added.
 * [[Structure Block|https://minecraft.fandom.com/wiki/Structure_Block]]
 * [[Jigsaw Block|https://minecraft.fandom.com/wiki/Jigsaw_Block]]
 * [[Debug Stick|https://minecraft.fandom.com/wiki/Debug_Stick]]
+* [[Illusioner Spawn Egg|https://minecraft.fandom.com/wiki/Illusioner]]
 
 ## Planned
 * make Elytra loops possible, remove head pitch limit
