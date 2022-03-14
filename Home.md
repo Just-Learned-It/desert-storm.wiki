@@ -19,9 +19,12 @@ Here's an overview of all the content and features added.
 
 * [[Lightning Trap]]
 * [[Coconut]]
+* [[Banana]]
 * [[Cocktails]]
 * [[Battery]]
-* [[Banana]]
+* [[Sandblaster]]
+* [[Barrel Hammer]]
+* [[Tornado Cleaner]]
 
 ### Structures / Features
 
