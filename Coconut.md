@@ -9,4 +9,4 @@ Don't get hit: they cause the same amount of damage as an anvil would.
 
 ### Use
 
-[[Feed monkeys|Monkeys#Feeding]] and find treasures.
+[[Feed monkeys|Monkey#feeding]] and find treasures.

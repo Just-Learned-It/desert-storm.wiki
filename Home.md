@@ -7,7 +7,7 @@ Here's an overview of all the content and features added.
 ### Animals and Mobs
 
 * [[Monkey]]
-* [[Rolling Barrels]]
+* [[Rolling Barrel]]
 
 ### Bosses
 
