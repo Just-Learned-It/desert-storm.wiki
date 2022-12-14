@@ -9,7 +9,7 @@ Enable it using `/gamerule dropPlayerHeads true`, disable it with `/gamerule dro
 
 ### Why
 
-Player heads should be obtainable in survival. Whether you use them as decoration or war trophies, is up to you. But in any case, you now no
+Player heads should be obtainable in survival. Whether you use them as decoration or war trophies is up to you. But in any case, you now no
 longer need commands.
 
 Tip: when in singleplayer, use potions of harming to make it count as a player kill and get the head.

@@ -57,5 +57,4 @@ Here's an overview of all the content and features added.
 
 ## Planned
 
-* make Elytra loops possible, remove head pitch limit
-* Leaves/all instant break don't use durability
+* Leaves/all instant break blocks don't use durability

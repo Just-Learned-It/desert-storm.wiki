@@ -5,4 +5,4 @@ same as an enderman placing a block.
 
 ### Options
 
-Enable it using `/gamerule mobGriefing true`, disable it with `/gamerule mobGriefing false`.
+Enable using `/gamerule mobGriefing true`, disable with `/gamerule mobGriefing false`.

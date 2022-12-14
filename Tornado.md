@@ -1,9 +1,10 @@
-Tornadoes occur randomly with a chance of 1:50.000. They always spawn at most 16 blocks in every direction away from a player. As they chase
-players and can yeet entities you should avoid making contact with them or you might be blown away.
+Tornadoes occur randomly with a chance of 1:50.000. They always spawn at most 16 blocks in every direction away from a player. They chase
+players and can yeet all entities, so avoid making contact with them. Otherwise, you might be blown away.
 
 ### Lifetime
 
-Tornadoes spawn with a duration between 1-2 minutes. After this time has passed, they disappear into thin air. Using a [[TornadoCleaner]]
+Tornadoes spawn with a random lifetime between 1-2 minutes. After this time has passed, they disappear into thin air. Using
+a [[TornadoCleaner]]
 reduces the lifetime.
 
 ### Picking up Blocks

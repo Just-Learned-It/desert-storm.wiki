@@ -1,7 +1,7 @@
 ### What
 
 The Gamerule `evokerRabbitChance` sets the chance of an evoker spawning
-1 [[Killer Bunny|https://minecraft.fandom.com/wiki/Rabbit#The_Killer_Bunny]] instead of 3 vexes as his attack.
+a single [[Killer Bunny|https://minecraft.fandom.com/wiki/Rabbit#The_Killer_Bunny]] instead of 3 vexes as his attack.
 
 ### Options
 
