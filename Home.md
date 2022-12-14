@@ -31,7 +31,7 @@ Here's an overview of all the content and features added.
 * [[Ruined House]]
 * [[Monkey King Level]]
 * [[Mummy Tombs]]
-* [[Aether Portals]]
+* [[Aether Portal]]
 
 ### Gamerules
 

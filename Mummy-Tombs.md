@@ -5,7 +5,7 @@ Tombs generate in all Desert biomes. They contain a lot of valuables like a cree
 * Enchanted Golden Apples
 * Wither Skeleton Skulls
 * Enchanted Books (Level 30)
-* [[LightningTrap]]
+* [[Lightning Trap]]
 * [[Sandblaster]]
 
 ### Images
