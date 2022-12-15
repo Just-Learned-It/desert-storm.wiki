@@ -1,7 +1,9 @@
 **Welcome to the Desert Storm wiki!**
 
 Here's a quick overview of all the content and features.
-# New Content
+
+## New Content
+
 ### Animals and Mobs
 
 * [[Monkey]]
@@ -15,14 +17,14 @@ Here's a quick overview of all the content and features.
 
 ### Items and Blocks
 
-* [[Lightning Trap]]
-* [[Coconut]]
 * [[Banana]]
 * [[Cocktails]]
 * [[Battery]]
 * [[Sandblaster]]
 * [[Barrel Hammer]]
 * [[Tornado Cleaner]]
+* [[Coconut]]
+* [[Lightning Trap]]
 
 ### Structures / Features
 
