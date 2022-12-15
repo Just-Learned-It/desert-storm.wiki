@@ -1,9 +1,7 @@
-### Welcome to the Desert Storm wiki!
+**Welcome to the Desert Storm wiki!**
 
-Here's an overview of all the content and features added.
-
-## List of content added
-
+Here's a quick overview of all the content and features.
+# New Content
 ### Animals and Mobs
 
 * [[Monkey]]
@@ -15,7 +13,7 @@ Here's an overview of all the content and features added.
 * [[Tornado]]
 * [[Monkey King]]
 
-### Blocks and Items
+### Items and Blocks
 
 * [[Lightning Trap]]
 * [[Coconut]]
@@ -28,7 +26,7 @@ Here's an overview of all the content and features added.
 
 ### Structures / Features
 
-* [[Ruined House]]
+* [[Run Down House]]
 * [[Monkey King Level]]
 * [[Mummy Tombs]]
 * [[Aether Portal]]
@@ -38,6 +36,7 @@ Here's an overview of all the content and features added.
 * [[Player Heads]]
 * [[Evoker Bunnies]]
 * [[Flying Pigs]]
+* [[Sandblaster Cooldown]]
 
 ## Quality of Life
 
@@ -54,7 +53,3 @@ Here's an overview of all the content and features added.
 * [[Jigsaw Block|https://minecraft.fandom.com/wiki/Jigsaw_Block]]
 * [[Debug Stick|https://minecraft.fandom.com/wiki/Debug_Stick]]
 * [[Illusioner Spawn Egg|https://minecraft.fandom.com/wiki/Illusioner]]
-
-## Planned
-
-* Leaves/all instant break blocks don't use durability

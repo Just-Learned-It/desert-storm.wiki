@@ -7,6 +7,10 @@ Coconuts have a 1% chance of randomly falling down but a 10% chance when a playe
 
 Don't get hit: they cause the same amount of damage as an anvil would.
 
-### Use
+### Usage
 
 [[Feed monkeys|Monkey#feeding]] and find treasures.
+
+### Images
+
+![coconut hanging from jungle tree](../images/coconut.png)

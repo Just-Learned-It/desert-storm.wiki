@@ -1,4 +1,4 @@
-### What
+### Info
 
 When enabled, after a player has been killed by another player the game will either place the dead player's head as a block or drop it as an
 item at the place of death.
@@ -6,8 +6,9 @@ item at the place of death.
 ### Options
 
 Enable it using `/gamerule dropPlayerHeads true`, disable it with `/gamerule dropPlayerHeads false`.
+This is enabled by default.
 
-### Why
+### Reason
 
 Player heads should be obtainable in survival. Whether you use them as decoration or war trophies is up to you. But in any case, you now no
 longer need commands.

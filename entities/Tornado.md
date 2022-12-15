@@ -4,7 +4,7 @@ players and can yeet all entities, so avoid making contact with them. Otherwise,
 ### Lifetime
 
 Tornadoes spawn with a random lifetime between 1-2 minutes. After this time has passed, they disappear into thin air. Using
-a [[TornadoCleaner]]
+a [[Tornado Cleaner]]
 reduces the lifetime.
 
 ### Picking up Blocks

@@ -28,3 +28,11 @@ In creative mode, you can find them right behind the vanilla potions.
 | Multivitamine    | Feel the power of Vitamins!             | Apple / Carrot        | Nightvision 3600, Instant Health 10 5              |
 | Midas            | The dream of every alchemist come true! | Golden Apple / Carrot | Midas Touch 600                                    |
 | Molotov          | Fiery Vodka!                            | Firecharge            | Molotov                                            |
+
+### Images
+
+![gold armour steve with gold blocks surrounded by gold](../images/midas.png)
+![ice_spikes biome, ice at the border of the screen](../images/iced.png)
+![burning steve surrounded by fire](../images/molotov.png)
+![lots of status effects](../images/random.png)
+![lots of status effects](../images/random2.png)

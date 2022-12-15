@@ -6,3 +6,7 @@ same as an enderman placing a block.
 ### Options
 
 Enable using `/gamerule mobGriefing true`, disable with `/gamerule mobGriefing false`.
+
+### Images
+
+![spiders surrounded by cobwebs](../images/cobweb.png)
