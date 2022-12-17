@@ -9,4 +9,4 @@ Enable using `/gamerule mobGriefing true`, disable with `/gamerule mobGriefing f
 
 ### Images
 
-![spiders surrounded by cobwebs](../images/cobweb.png)
+![spiders surrounded by cobwebs](images/cobweb.png)

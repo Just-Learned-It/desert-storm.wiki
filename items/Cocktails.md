@@ -31,8 +31,8 @@ In creative mode, you can find them right behind the vanilla potions.
 
 ### Images
 
-![gold armour steve with gold blocks surrounded by gold](../images/midas.png)
-![ice_spikes biome, ice at the border of the screen](../images/iced.png)
-![burning steve surrounded by fire](../images/molotov.png)
-![lots of status effects](../images/random.png)
-![lots of status effects](../images/random2.png)
+![gold armour steve with gold blocks surrounded by gold](images/midas.png)
+![ice_spikes biome, ice at the border of the screen](images/iced.png)
+![burning steve surrounded by fire](images/molotov.png)
+![lots of status effects](images/random.png)
+![lots of status effects](images/random2.png)

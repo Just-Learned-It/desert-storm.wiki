@@ -15,4 +15,4 @@ Pigs are now (1.18) almost useless. They can get you an advancement (the parrots
 without a hoglin farm. But other than that, they have no function. That's where this gamerule comes into play, making pigs a cheap and
 reliable feature for transportation again like they once were.
 
-![pig with elytra in the end](../images/flying_pig.png)
+![pig with elytra in the end](images/flying_pig.png)

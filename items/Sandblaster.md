@@ -8,4 +8,4 @@ Requires sand in your inventory or creative mode.
 Can be enchanted with Infinity, but you still need at least one sand in your inventory.
 Has a small cooldown to prevent lag.
 
-![](../images/sandblaster.png)
+![](images/sandblaster.png)

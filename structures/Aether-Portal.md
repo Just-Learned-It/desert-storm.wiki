@@ -19,4 +19,4 @@ return portal will be generated after going through.
 ### Images
 
 An Aether Portal next to its relative, the nether portal.
-![aether portal in the nether](../images/aether_portal.png)
+![aether portal in the nether](images/aether_portal.png)

@@ -16,6 +16,6 @@ To further build upon this reference, every evoker having spawned a killer bunny
 
 ### Images
 
-![an evoker named Time the Evoker attacking the player](../images/tim_the_evoker.png)
-![an evoker named Time the Evoker next to a killer bunny](../images/killer_bunny.png)
-![a killer bunny attacking the player](../images/killer_bunny2.png)
+![an evoker named Time the Evoker attacking the player](images/tim_the_evoker.png)
+![an evoker named Time the Evoker next to a killer bunny](images/killer_bunny.png)
+![a killer bunny attacking the player](images/killer_bunny2.png)

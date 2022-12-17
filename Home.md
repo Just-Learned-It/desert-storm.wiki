@@ -1,44 +1,6 @@
-**Welcome to the Desert Storm wiki!**
+## Welcome to the Desert Storm wiki!
 
-Here's a quick overview of all the content and features.
-
-## New Content
-
-### Animals and Mobs
-
-* [[Monkey]]
-* [[Rolling Barrel]]
-
-### Bosses
-
-* [[Sandstorm]]
-* [[Tornado]]
-* [[Monkey King]]
-
-### Items and Blocks
-
-* [[Banana]]
-* [[Cocktails]]
-* [[Battery]]
-* [[Sandblaster]]
-* [[Barrel Hammer]]
-* [[Tornado Cleaner]]
-* [[Coconut]]
-* [[Lightning Trap]]
-
-### Structures / Features
-
-* [[Run Down House]]
-* [[Monkey King Level]]
-* [[Mummy Tombs]]
-* [[Aether Portal]]
-
-### Gamerules
-
-* [[Player Heads]]
-* [[Evoker Bunnies]]
-* [[Flying Pigs]]
-* [[Sandblaster Cooldown]]
+See the sidebar for a quick overview of all the content and features.
 
 ## Quality of Life
 

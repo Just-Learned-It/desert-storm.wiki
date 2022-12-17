@@ -8,4 +8,4 @@ Monkey King Levels generate in jungle biomes.
 
 ### Images
 
-![bottom kong level, cobblestone hall](../images/kong_start.png)
+![bottom kong level, cobblestone hall](images/kong_start.png)

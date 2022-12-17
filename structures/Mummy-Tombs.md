@@ -12,5 +12,5 @@ Tombs generate in all Desert biomes. They contain a lot of valuables like a cree
 
 ### Images
 
-![from the outside](../images/tomb_out.png)
-![inside the tomb](../images/tomb_in.png)
+![from the outside](images/tomb_out.png)
+![inside the tomb](images/tomb_in.png)

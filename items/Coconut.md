@@ -13,4 +13,4 @@ Don't get hit: they cause the same amount of damage as an anvil would.
 
 ### Images
 
-![coconut hanging from jungle tree](../images/coconut.png)
+![coconut hanging from jungle tree](images/coconut.png)
